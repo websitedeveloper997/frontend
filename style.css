@@ -2,6 +2,7 @@
     margin: 0;
     padding: 0;
     text-align: center;
+    overflow: hidden;
 }
 
 h1{
@@ -12,8 +13,8 @@ h1{
 }
 
 .choice{
-    height: 210px;
-    width: 210px;
+    height: 200px;
+    width: 200px;
     border-radius: 50%;
     display: flex;
     justify-content: center;
@@ -25,8 +26,8 @@ h1{
 }
 
 img{
-    height: 150px;
-    width: 150px;
+    height: 140px;
+    width: 140px;
     object-fit: cover;
     border-radius: 50%;
 }
